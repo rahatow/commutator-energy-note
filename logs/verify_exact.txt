@@ -1,0 +1,56 @@
+Python 3.14.5 - exact rational arithmetic
+
+Section 2. Theorem 1, Lemma 2, Corollary 3, equation (5)
+[ok] identity (1), D=2, 3 random subspaces
+[ok] equation (3) and Tr Delta = 0, D=2
+[ok] Lemma 2(ii): Delta(V_perp) = -Delta(V), D=2
+[ok] Corollary 3: sigma(V_perp) = sigma(V), D=2
+[ok] equation (5) on all matrix units, D=2
+[ok] identity (1), D=3, 8 random subspaces
+[ok] equation (3) and Tr Delta = 0, D=3
+[ok] Lemma 2(ii): Delta(V_perp) = -Delta(V), D=3
+[ok] Corollary 3: sigma(V_perp) = sigma(V), D=3
+[ok] equation (5) on all matrix units, D=3
+[ok] identity (1), D=4, 6 random subspaces
+[ok] equation (3) and Tr Delta = 0, D=4
+[ok] Lemma 2(ii): Delta(V_perp) = -Delta(V), D=4
+[ok] Corollary 3: sigma(V_perp) = sigma(V), D=4
+[ok] equation (5) on all matrix units, D=4
+[ok] Corollary 3: minimum formula with commutative V_perp, D=2, all r <= D-1
+[ok] Corollary 3: minimum formula with commutative V_perp, D=3, all r <= D-1
+[ok] Corollary 3: minimum formula with commutative V_perp, D=4, all r <= D-1
+
+Section 3. Parameters (4), Theorem 4
+[ok] parameter identities behind (4), all 2 <= D <= 40 and 0 < M < D^2-1
+[ok] tetrahedron ETF, D=3: Delta = 0, S = bound, (b), strong regularity  (M=3, S=27/2)
+[ok] V_z with rational phases, D=2: Delta = 0, S = bound, (b), strong regularity  (M=1, S=0)
+[ok] V_z with rational phases, D=3: Delta = 0, S = bound, (b), strong regularity  (M=3, S=27/2)
+[ok] V_z with rational phases, D=4: Delta = 0, S = bound, (b), strong regularity  (M=6, S=96)
+[ok] V_z with rational phases, D=5: Delta = 0, S = bound, (b), strong regularity  (M=10, S=375)
+[ok] local observables 2x2: Delta = 0, S = bound, (b), strong regularity  (M=6, S=96)
+[ok] a random subspace (D=3, M=4) is not extremal and (b) fails
+[ok] V_z with z=1, D=3, equals the tetrahedron ETF space
+
+Example 6. Two-qubit Pauli matrices
+[ok] 280 spaces with parameters (16,6,2,2); Tr(Pi_V E) = 6, 3, 2 in 70, 120, 90 cases  ({6: 70, 2: 90, 3: 120})
+
+Section 4. Examples
+[ok] Proposition 9, (2, 2): sigma equals the formula  (sigma=0)
+[ok] Proposition 9, (2, 3): sigma equals the formula  (sigma=144/5)
+[ok] Proposition 9, (3, 3): sigma equals the formula  (sigma=0)
+[ok] Proposition 9, (2, 4): sigma equals the formula  (sigma=1440/7)
+[ok] Proposition 9, (2, 2, 2): not extremal  (sigma=864/7)
+[ok] {0,1,2,4,5,8,10} is a (15,7,3) difference set, so |<v_i,v_j>|^2 = (7-3)/49 = 4/49
+[ok] Paley conference matrix of order 14: symmetric, C^2 = 13, so a real ETF of 14 vectors in R^7 exists
+[ok] Corollary 11: mu is not an integer, (i) all 3 <= D <= 1000, (ii) all odd D <= 1000
+
+Section 5. Proposition 12, Corollary 13
+[ok] Proposition 12: scalar-splitting identity, D=3
+[ok] Proposition 12: inequality, D=3
+[ok] Proposition 12: for k = D-1 it becomes T = 2D^2(M-p), D=3
+[ok] Proposition 12: scalar-splitting identity, D=4
+[ok] Proposition 12: inequality, D=4
+[ok] Proposition 12: for k = D-1 it becomes T = 2D^2(M-p), D=4
+[ok] Corollary 13 is attained for D=3, k=1, M=3 (su(2) block)  (S=54, Theorem 1 gives 27/2)
+
+ALL CHECKS PASSED   [6 s]

@@ -1,0 +1,137 @@
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[margin=1in]{geometry}
+\usepackage[hidelinks]{hyperref}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\C}{\mathbb C}
+\newcommand{\id}{\mathrm{id}}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\rank}{rank}
+\newcommand{\n}[1]{\lVert #1\rVert^2}
+\title{Supplement: expanded computations}
+\author{Rakhat Aitzhan}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\noindent This file writes out the algebra that the note \emph{A lower bound for the commutator energy of orthonormal observables, and strongly regular quantum graphs} states briefly. Numbering of statements and equations (1)--(5) is that of the note, draft of 15 December 2026. Nothing here is needed to state the results.
+
+\section{Conventions and trace formulas}
+$X_1,\dots,X_M$ are Hermitian, $\Tr X_i=0$, $\Tr(X_iX_j)=D\delta_{ij}$, and $\n A=\Tr(A^*A)$ without any factor $1/D$. Write $(A\otimes B)_{ij,kl}=A_{ik}B_{jl}$ and $F_{ij,kl}=\delta_{il}\delta_{jk}$, so $F(u\otimes v)=v\otimes u$. Then
+\[
+[(A\otimes B)F]_{ij,kl}=A_{il}B_{jk},\qquad
+\Tr_2[(A\otimes B)F]_{ik}=\sum_jA_{ij}B_{jk}=(AB)_{ik},\qquad
+\Tr[(A\otimes B)F]=\Tr(AB).
+\]
+Also $\Tr_2(A\otimes B)=\Tr(B)A$, $\Tr F=D$, $\Tr_2F=\one$. With $P=\frac12(\one-F)$ this gives $\Tr P=\frac{D(D-1)}2$ and $\Tr_2P=\frac{D-1}2\one$.
+
+\section{Theorem 1}
+\textbf{Commutators.} For Hermitian $A,B$ the matrix $[A,B]$ is anti-Hermitian, so
+\[
+\n{[A,B]}=-\Tr([A,B]^2)=2\Tr(A^2B^2)-2\Tr(ABAB).
+\]
+The sum over $i<j$ is half the sum over all $(i,j)$, since the terms $i=j$ vanish:
+$S=\Tr Q^2-\sum_{i,j}\Tr(X_iX_jX_iX_j)$, which is (2).
+
+\textbf{Trace of $\Delta$.} $\Tr(PK)=\frac12\sum_i[(\Tr X_i)^2-\Tr X_i^2]=-\frac{MD}2$, and $m\Tr P=\frac M{D-1}\cdot\frac{D(D-1)}2=\frac{MD}2$. So $\Tr\Delta=0$.
+
+\textbf{Square, first way.} $PK=\Delta-mP$ with $\Delta P=P\Delta=\Delta$, hence
+\[
+\Tr((PK)^2)=\n\Delta-2m\Tr\Delta+m^2\Tr P=\n\Delta+\frac{M^2D}{2(D-1)}.
+\]
+
+\textbf{Square, second way.} $P$ commutes with $K$, so $(PK)^2=PK^2$, and $K^2=\sum_{i,j}X_iX_j\otimes X_iX_j$:
+\[
+2\Tr(PK^2)=\sum_{i,j}\bigl[(\Tr X_iX_j)^2-\Tr(X_iX_jX_iX_j)\bigr]=MD^2+\bigl(S-\Tr Q^2\bigr).
+\]
+
+\textbf{Combination.} $\Tr Q=MD$ gives $\n{Q-M\one}=\Tr Q^2-2M\cdot MD+M^2D=\Tr Q^2-M^2D$. Therefore
+\[
+S=2\n\Delta+\frac{M^2D}{D-1}-MD^2+M^2D+\n{Q-M\one}
+ =\frac{D^2}{D-1}M(M-D+1)+\n{Q-M\one}+2\n\Delta ,
+\]
+because $\frac{M^2D}{D-1}+M^2D=\frac{M^2D^2}{D-1}$ and $MD^2=\frac{D^2}{D-1}M(D-1)$.
+
+\textbf{Equality.} $\Tr_2(PK)=\frac12\sum_i[\Tr(X_i)X_i-X_i^2]=-\frac12Q$, so $\Tr_2\Delta=-\frac12Q+m\frac{D-1}2\one=-\frac12(Q-M\one)$, which is (3).
+
+\section{Lemma 2 and Corollary 3}
+For an orthonormal Hermitian basis $E_\mu$ of $M_D(\C)$, $\Tr(E_\mu E_\nu)=\delta_{\mu\nu}$, one has $\sum_\mu E_\mu\otimes E_\mu=F$. Taking $E_0=\one/\sqrt D$ and rescaling the others by $\sqrt D$ gives $K=DF-\one$ for the full traceless space, where $m=\frac{D^2-1}{D-1}=D+1$. Hence $PK=-(D+1)P$ and $\Delta=0$.
+
+With $r=D^2-1-M$ and $S(V^\perp)=0$: $\sigma(V^\perp)=-\frac{D^2}{D-1}r(r-D+1)=\frac{D^2}{D-1}r(D-1-r)$. This is non-negative for $0\le r\le D-1$ and zero exactly at $r=0$ and $r=D-1$.
+
+\section{Theorem 4}
+\textbf{Equation (5), term by term.}
+\begin{align*}
+\Tr_2[K(\one\otimes Y)]&=\textstyle\sum_iX_i\Tr(X_iY)=D\,\Pi_V(Y),\\
+\Tr_2[KF(\one\otimes Y)]&=\textstyle\sum_i\Tr_2[(X_iY\otimes X_i)F]=\sum_iX_iYX_i=A_V(Y),\\
+\Tr_2[(\one-F)(\one\otimes Y)]&=\Tr(Y)\one-Y,
+\end{align*}
+using $F(\one\otimes Y)=(Y\otimes\one)F$ and $2\Delta=K-KF+m(\one-F)$.
+
+\textbf{Injectivity.} $\Tr_2[B(\one\otimes e_{ba})]_{ik}=B_{ia,kb}$. So if $\Tr_2[B(\one\otimes Y)]=0$ for all $Y$, then $B=0$.
+
+\textbf{Parameters.} With $\lambda=D-2+(m-1)(m-2)$ and $\mu=m(m-1)$:
+\begin{align*}
+\lambda-\mu&=D-2+m^2-3m+2-m^2+m=D-2m=(D-m)+(-m),\\
+\mu-k&=m^2-m-mD+m=-m(D-m).
+\end{align*}
+So $D-m$ and $-m$ are the roots of $x^2-(\lambda-\mu)x-(k-\mu)=0$, which is the defining equation on traceless matrices ($J=0$). On $\one$, where $A=k$ and $J=D^2$, it requires $k^2=k+\lambda k+\mu(D^2-1-k)$. The right side equals
+\[
+m(D-1)\bigl[1+D-2m+(m-1)(D+1)\bigr]=m(D-1)\cdot m(D-1)=k^2 .
+\]
+
+\section{Proposition 5}
+The trace of $Y\mapsto XYX$ on $M_D(\C)$ is $|\Tr X|^2$, here $0$. The eigenvalues are $M$ on $\one$, $D-m$ with multiplicity $e=\rank E$, and $-m$ with multiplicity $D^2-1-e$. So $0=M+De-m(D^2-1)$, and $m(D^2-1)=M(D+1)$ gives $e=M$. Next,
+$\sum_{i,j}\Tr(X_iX_jX_iX_j)=\sum_i\Tr(X_iA_V(X_i))=D\Tr(\Pi_VA_V)$, and $A_V=DE-m\,\id$ on traceless matrices, so $\Tr(\Pi_VA_V)=D\Tr(\Pi_VE)-mM$. With $\Tr Q^2=M^2D$:
+\[
+S=M^2D-D^2\Tr(\Pi_VE)+\frac{DM^2}{D-1}=\frac{D^2M^2}{D-1}-D^2\Tr(\Pi_VE),\qquad
+\frac{D^2M^2}{D-1}-\frac{D^2M(M-D+1)}{D-1}=D^2M .
+\]
+
+\section{Propositions 7, 8 and 9}
+\textbf{Proposition 7.} From $\sum_\beta\Tr(P_\alpha P_\beta)=\frac ND$ we get $1+(N-1)s=\frac ND$, so $s=\frac{N-D}{D(N-1)}$ and $1-s=\frac{N(D-1)}{D(N-1)}$. Then $a^2=\frac D{1-s}=\frac{D^2(N-1)}{N(D-1)}$ and $a^2\frac N{D^2}=\frac{N-1}{D-1}$. In $K$ the cross term is $\frac1N\sum_{\alpha,\beta}P_\alpha\otimes P_\beta=\frac1N\cdot\frac{N^2}{D^2}\one=\frac N{D^2}\one$.
+
+\textbf{Proposition 8.} $e_{ab}\otimes e_{ab}$ maps $\psi$ to $\psi_{bb}\,e_a\otimes e_a$, and $\psi_{bb}=0$ for antisymmetric $\psi$. The same argument covers $a=b$. So on $\Lambda^2$ only $\frac D2\sum_{a,b}e_{ab}\otimes e_{ba}=\frac D2F=-\frac D2$ remains.
+
+\textbf{Proposition 9, $n=2$.} On $\Lambda^2(\C^{d_1}\otimes\C^{d_2})$ the signs are $(-,+)$ and $(+,-)$, with dimensions
+\[
+p=\tfrac{d_1(d_1-1)}2\cdot\tfrac{d_2(d_2+1)}2,\qquad q=\tfrac{d_1(d_1+1)}2\cdot\tfrac{d_2(d_2-1)}2 .
+\]
+So $pq=\frac{D^2(d_1^2-1)(d_2^2-1)}{16}$ and $p+q=\frac D4\bigl[(d_1-1)(d_2+1)+(d_1+1)(d_2-1)\bigr]=\frac{D(D-1)}2$. A traceless operator with two eigenvalues $x,y$ of multiplicities $p,q$ has $\n\cdot=(x-y)^2\frac{pq}{p+q}$. With $|x-y|=2|d_1-d_2|$,
+\[
+2\n\Delta=8(d_1-d_2)^2\cdot\frac{D^2(d_1^2-1)(d_2^2-1)}{16}\cdot\frac2{D(D-1)}=\frac{D(d_1-d_2)^2(d_1^2-1)(d_2^2-1)}{D-1}.
+\]
+
+\section{Proposition 12 and Corollary 13}
+Put $m_V=\frac M{D-1}$, $m_Z=\frac k{D-1}$. Since all traces of $Q_V-M\one$, $Q_Z-k\one$, $\Delta_V$, $\Delta_Z$ vanish,
+\[
+\Tr(Q_VQ_Z)=\Tr\bigl((Q_V-M\one)(Q_Z-k\one)\bigr)+kMD,\qquad
+\Tr(PK_VPK_Z)=\Tr(\Delta_V\Delta_Z)+\frac{kMD}{2(D-1)} .
+\]
+Eliminating $\sum\Tr(X_iZ_\alpha X_iZ_\alpha)$ gives $T=2\Tr(Q_VQ_Z)+4\Tr(PK_VPK_Z)-2D^2p$. The constant part is
+\[
+2kMD+\frac{2kMD}{D-1}-2D^2p=\frac{2D^2kM}{D-1}-2D^2p=\frac{2D^2}{D-1}\bigl(kM-(D-1)p\bigr).
+\]
+For Corollary 13 put $T=p=0$. Then $\sigma(V)\ge\frac{D^2kM^2}{(D-1)(D-1-k)}$ and
+\[
+S\ge\frac{D^2M}{D-1}\Bigl[M-D+1+\frac{kM}{D-1-k}\Bigr]
+=\frac{D^2M}{D-1}\cdot\frac{(D-1)(M-D+1+k)}{D-1-k}=\frac{D^2M(M-D+1+k)}{D-1-k}.
+\]
+
+\section{Boundary cases}
+\begin{center}
+\begin{tabular}{p{0.2\textwidth}p{0.72\textwidth}}
+\toprule
+Case & Status\\
+\midrule
+$D=2$ & Every $V$ is extremal; $S=0,8,24$ for $M=1,2,3$. Corollary 13 is empty.\\
+$M=1$, $D\ge3$ & The bound $-\frac{D^2(D-2)}{D-1}$ is negative, the minimum is $0$. Not extremal.\\
+$M=D-1$ & $m=1$, $\mu=0$, the bound is $0$. Extremal exactly when $V$ is commutative.\\
+$M=D(D-1)$ & $r=D-1$. Extremal exactly when $V^\perp$ is commutative.\\
+$M=D^2-1$ & Equality, $S=D^3(D^2-1)$. Excluded in Theorem 4: $\id,J,A_V$ are linearly dependent.\\
+$k=D-1$ & Proposition 12 becomes $T=2D^2(M-p)$. Excluded in Corollary 13.\\
+\bottomrule
+\end{tabular}
+\end{center}
+\end{document}

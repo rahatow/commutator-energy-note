@@ -1,0 +1,64 @@
+Question 14: all D <= 7, D-1 <= M <= (D^2-1)/2
+  (2,1): 0.000e+00 after 1 run(s)
+  (3,2): -1.974e-16 after 1 run(s)
+  (3,3): -2.442e-15 after 1 run(s)
+  (3,4): -8.882e-15 after 1 run(s)
+  (4,3): 0.000e+00 after 1 run(s)
+  (4,4): -6.661e-16 after 1 run(s)
+  (4,5): 2.220e-15 after 1 run(s)
+  (4,6): 6.573e-14 after 1 run(s)
+  (4,7): -1.776e-15 after 1 run(s)
+  (5,4): -1.137e-15 after 1 run(s)
+  (5,5): 1.110e-15 after 1 run(s)
+  (5,6): 5.149e-02 after 40 run(s)
+  (5,7): -7.105e-15 after 3 run(s)
+  (5,8): 7.105e-14 after 1 run(s)
+  (5,9): -5.329e-15 after 1 run(s)
+  (5,10): 6.750e-14 after 1 run(s)
+  (5,11): 7.816e-14 after 1 run(s)
+  (5,12): -3.553e-14 after 1 run(s)
+  (6,5): -7.895e-16 after 1 run(s)
+  (6,6): -1.110e-15 after 1 run(s)
+  (6,7): 3.571e-02 after 40 run(s)
+  (6,8): 1.332e-14 after 1 run(s)
+  (6,9): 4.272e-13 after 1 run(s)
+  (6,10): 6.525e-12 after 7 run(s)
+  (6,11): 2.967e-13 after 1 run(s)
+  (6,12): 1.563e-13 after 1 run(s)
+  (6,13): 4.263e-14 after 1 run(s)
+  (6,14): 6.395e-14 after 1 run(s)
+  (6,15): 1.528e-13 after 1 run(s)
+  (6,16): 9.948e-14 after 1 run(s)
+  (6,17): 4.263e-14 after 1 run(s)
+  (7,6): 1.160e-15 after 1 run(s)
+  (7,7): 2.220e-16 after 1 run(s)
+  (7,8): 2.813e-02 after 40 run(s)
+  (7,9): 1.994e-02 after 40 run(s)
+  (7,10): 2.671e-03 after 40 run(s)
+  (7,11): 4.761e-13 after 6 run(s)
+  (7,12): 8.919e-12 after 2 run(s)
+  (7,13): 1.648e-11 after 40 run(s)
+  (7,14): 9.419e-05 after 40 run(s)
+  (7,15): 3.816e-12 after 1 run(s)
+  (7,16): 2.167e-13 after 1 run(s)
+  (7,17): 1.421e-14 after 1 run(s)
+  (7,18): 5.684e-13 after 1 run(s)
+  (7,19): 7.105e-14 after 1 run(s)
+  (7,20): 1.847e-13 after 1 run(s)
+  (7,21): 7.105e-15 after 1 run(s)
+  (7,22): -7.105e-15 after 1 run(s)
+  (7,23): 1.421e-13 after 1 run(s)
+  (7,24): -1.421e-14 after 1 run(s)
+table of Question 14 and the case (7,14)
+  (5,6): best 0.051494613, reached (within 1e-7) by 400/400 runs
+  (6,7): best 0.035714382, reached (within 1e-7) by 400/400 runs
+  (7,8): best 0.028133051, reached (within 1e-7) by 244/400 runs
+  (7,9): best 0.019944243, reached (within 1e-7) by 400/400 runs
+  (7,10): best 0.002671024, reached (within 1e-7) by 364/800 runs
+  (7,14): best 0.000061607, reached (within 1e-7) by 1/400 runs
+Question 15: least-squares search
+   {'D': 4, 'M': 4, 'runs': 60, 'solutions': 60, 'S_over_D2': {'1.333333': 40, '3.0': 20}, 'bound': 1.3333333333333333}
+   {'D': 3, 'M': 3, 'runs': 60, 'solutions': 60, 'S_over_D2': {'1.5': 60}, 'bound': 1.5}
+   {'D': 3, 'M': 4, 'runs': 60, 'solutions': 60, 'S_over_D2': {'4.0': 60}, 'bound': 4.0}
+   {'D': 3, 'M': 5, 'runs': 60, 'solutions': 60, 'S_over_D2': {'7.5': 60}, 'bound': 7.5}
+python 3.14.5, numpy 2.5.5, scipy 1.18.1; 75 s

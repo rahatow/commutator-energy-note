@@ -1,0 +1,76 @@
+numpy 2.5.5
+
+Theorem 1 and equation (5) on random subspaces (largest relative / absolute error)
+[ok] D=2, 3 values of M: identity (1): 8.9e-16
+[ok] D=2: equation (5): 6.3e-16
+[ok] D=3, 8 values of M: identity (1): 1.8e-15
+[ok] D=3: equation (5): 1.2e-15
+[ok] D=4, 15 values of M: identity (1): 1.2e-14
+[ok] D=4: equation (5): 4.9e-15
+[ok] D=5, 7 values of M: identity (1): 1.4e-14
+[ok] D=5: equation (5): 7.8e-15
+[ok] D=6, 7 values of M: identity (1): 3.6e-15
+[ok] D=6: equation (5): 5.8e-15
+[ok] D=7, 7 values of M: identity (1): 7.1e-15
+[ok] D=7: equation (5): 1.1e-14
+
+Extremal examples: max of |X_i orthonormality|, sigma, (b), strong regularity
+[ok] simplex ETF, D=2, m=2: 3.6e-15
+[ok] simplex ETF, D=3, m=1.5: 3.6e-15
+[ok] simplex ETF, D=4, m=1.333: 1.1e-14
+[ok] simplex ETF, D=5, m=1.25: 2.5e-14
+[ok] simplex ETF, D=6, m=1.2: 2.1e-14
+[ok] simplex ETF, D=7, m=1.167: 2.1e-14
+[ok] simplex ETF, D=8, m=1.143: 2.8e-14
+[ok] V_z, random phases, D=2, m=1: 8.2e-18
+[ok] V_z, random phases, D=3, m=1.5: 3.6e-15
+[ok] V_z, random phases, D=4, m=2: 1.4e-14
+[ok] V_z, random phases, D=5, m=2.5: 1.1e-13
+[ok] V_z, random phases, D=6, m=3: 2.3e-13
+[ok] V_z, random phases, D=7, m=3.5: 1.4e-14
+[ok] V_z, random phases, D=8, m=4: 1.4e-14
+[ok] 2 mutually unbiased bases, D=3, m=2: 7.1e-15
+[ok] 3 mutually unbiased bases, D=3, m=3: 3.6e-15
+[ok] 4 mutually unbiased bases, D=3, m=4: 2.8e-14
+[ok] 2 mutually unbiased bases, D=5, m=2: 2.8e-14
+[ok] 3 mutually unbiased bases, D=5, m=3: 1.4e-14
+[ok] 6 mutually unbiased bases, D=5, m=6: 4.5e-13
+[ok] 2 mutually unbiased bases, D=7, m=2: 3.4e-13
+[ok] 3 mutually unbiased bases, D=7, m=3: 9.1e-13
+[ok] 8 mutually unbiased bases, D=7, m=8: 7.3e-12
+[ok] harmonic ETF of 15 vectors in C^7 (M=14), m=2.333: 9.1e-13
+[ok] Paley ETF of 14 vectors in R^7 (M=13), m=2.167: 1.1e-13
+[ok] harmonic ETF of 11 vectors in C^5 (M=10), m=2.5: 5.7e-14
+[ok] harmonic ETF of 11 vectors in C^6 (M=10), m=2: 5.1e-13
+[ok] local observables (2, 2), m=2: 0.0e+00
+[ok] local observables (3, 3), m=2: 2.3e-13
+[ok] standard + Fourier basis give the quantum rook's graph e_ij -> D delta_ij e_ii - 2e_ij + sum_k e_(i+k,j+k), D=5: 8.9e-16
+[ok] D=3: a unitary invariant separates members of V_z (continuous moduli): 0.0e+00  (20.250, 17.284, 10.125, 2.966, 0.000)
+
+Proposition 9 and Remark 10
+[ok] (2, 3): defect formula: 1.8e-14  (sigma=28.800000)
+[ok] (2, 3): spectrum of A_V: 3.6e-15
+[ok] (2, 4): defect formula: 2.0e-13  (sigma=205.714286)
+[ok] (2, 4): spectrum of A_V: 6.0e-15
+[ok] (2, 5): defect formula: 2.3e-13  (sigma=720.000000)
+[ok] (2, 5): spectrum of A_V: 2.1e-14
+[ok] (3, 4): defect formula: 3.1e-13  (sigma=130.909091)
+[ok] (3, 4): spectrum of A_V: 1.1e-14
+[ok] (2, 2, 2): spectrum of A_V: 4.0e-15
+
+Proposition 12 and Corollary 13, random commuting Z in a random basis
+[ok] identity in the proof: 1.1e-12
+[ok] inequality (largest violation): 1.3e-24
+[ok] Corollary 13 (largest violation): 4.5e-13
+
+Stored spaces from search.py (data/spaces.npz): everything recomputed from the definitions
+[ok] (5,6): sigma/D^2 = 0.051495, table value 0.051495: 9.8e-15  (gradient 3e-08)
+[ok] (6,7): sigma/D^2 = 0.035714, table value 0.035714: 1.9e-14  (gradient 3e-08)
+[ok] (7,8): sigma/D^2 = 0.028133, table value 0.028133: 1.9e-14  (gradient 4e-08)
+[ok] (7,9): sigma/D^2 = 0.019944, table value 0.019944: 1.3e-14  (gradient 1e-08)
+[ok] (7,10): sigma/D^2 = 0.002671, table value 0.002671: 1.7e-14  (gradient 1e-08)
+[ok] all other (D,M) with D <= 7: largest sigma/D^2: 8.9e-12  ((7,13) and (7,14) are covered by the exact ETFs above)
+[ok] Question 15, D=M=4: strongly regular equation: 8.0e-15  (S/D^2 = 3.000000000, bound 4/3)
+[ok]    Proposition 5 for this space: 2.5e-14  (rank E = 4, Tr(Pi_V E) = 2.333333)
+
+ALL CHECKS PASSED   [1 s]
