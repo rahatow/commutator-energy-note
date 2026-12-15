@@ -1,6 +1,6 @@
 # Supplement to "A lower bound for the commutator energy of orthonormal observables, and strongly regular quantum graphs"
 
-Rakhat Aitzhan. Numbering refers to the draft of 15 December 2026.
+Rakhat Aitzhan. Numbering refers to the version of 15 December 2026.
 
 [![verify](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml/badge.svg)](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml)
 
