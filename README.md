@@ -2,7 +2,9 @@
 
 Rakhat Aitzhan. Numbering refers to the version of 15 December 2026.
 
-[![verify](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml/badge.svg)](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml)
+[![verify](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml/badge.svg)](https://github.com/rahatow/commutator-energy-note/actions/workflows/verify.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25240125.svg)](https://doi.org/10.5281/zenodo.25240125)
+
+The note itself (PDF and LaTeX source) is published on Zenodo: https://doi.org/10.5281/zenodo.25240125
 
 This repository lets a reader check the formulas, examples and numerical data of the note without writing code.
 
@@ -70,6 +72,10 @@ Each array has shape (D^2-1, M) and orthonormal columns c_1, ..., c_M. The matri
 - The checks on random spaces test the formulas. The proofs are in the note.
 - The counts of successful runs can change slightly with library versions.
 - Statements quoted from the literature are not checked here.
+
+## How to cite
+
+R. Aitzhan, *A lower bound for the commutator energy of orthonormal observables, and strongly regular quantum graphs*, Zenodo (2026), https://doi.org/10.5281/zenodo.25240125
 
 ## License
 
